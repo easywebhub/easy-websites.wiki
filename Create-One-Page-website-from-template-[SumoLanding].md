@@ -14,7 +14,7 @@
 ```/asset/assets/*``` (after deleted all old files)
  3. replace ```/layout/index.html``` by ```index.html``` of SumoLanding template 
  4. Build Website and Preview "On Browser" to see local website
-![](build-website.png)
+![](https://github.com/easywebhub/sumolanding/blob/gh-pages/img/build-website.png)
 
 #### Step 2: Extract data from layout to data (markdown) file
  In general, data defined at (index.md) file is binding to corresponding layout (index.html) using HandlebarJS syntax, ```{{variable-name}}``` . Other syntax could be found at Handlebar documentation
@@ -41,7 +41,7 @@
    + Create empty ```github.com``` repository
    + Create domain (or subdomain) and point to that github repo
  + Init github repo and and account in EasyWebBuilder, and ```Refresh``` ,dropdown of ```Build``` button
- ![](deploy-github.png)
+ ![](https://github.com/easywebhub/sumolanding/blob/gh-pages/img/deploy-github.png)
  + Synchronize
  + Click ```Set Domain```, dropdown of ```Deploy``` button, and file, e.g ```sumolanding.easywebhub.com```
  + then Deploy and see website on live domain 
